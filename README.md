@@ -36,6 +36,12 @@ Measures emission and reception of time-based identifiers between devices in a c
 - **[music #25](https://github.com/dhananjay-nautiyal/music/pull/25)** — Multi-platform Kotlin music client.  
   Merged request timeouts for the Ktor CIO HTTP clients.
 
+- **[husk_sdk #6](https://github.com/saimskywalker/husk_sdk/pull/6)** — SDK for building Flutter plugins with closed-source native code.  
+  Merged feature: `--json` output for the `doctor` and `check` commands.
+
+- **[tarpit #5](https://github.com/saimskywalker/tarpit/pull/5)** — Dart analyzer CLI + watchdog for Flutter widget tests that hang in FakeAsync.  
+  Merged `--test-function` option to check custom `testWidgets` wrappers.
+
 ---
 
 ## Currently
